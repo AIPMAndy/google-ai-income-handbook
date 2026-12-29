@@ -1,0 +1,59 @@
+{
+  "format": "worked-example/v1",
+  "guide": "google-ai-income-handbook",
+  "canonical": "https://aipmandy.github.io/google-ai-income-handbook/#worked-example",
+  "type": "teaching_example",
+  "authentication": false,
+  "read_only": true,
+  "question": "用 Google AI 对照两份报告，样本量缺了一项怎么办？",
+  "answer": "给每个数字标明报告和页码。没有披露的样本量保留为空，不能填零，也不能据此计算差值。",
+  "inputs": {
+    "report_a": {
+      "page": 3,
+      "sample": 120
+    },
+    "report_b": {
+      "page": 2,
+      "sample": null
+    }
+  },
+  "expected_output": {
+    "sample_a": 120,
+    "sample_b": null,
+    "difference": null
+  },
+  "steps": "选“研究简报”。练习用的报告甲第 3 页列出 120 人，报告乙第 2 页只说明调查对象。",
+  "result": "甲为 120 人（第 3 页）。乙为未披露（第 2 页）。差值不可计算。",
+  "on_error": "如引用找不到原句，退回待确认。调查时间或人群不同的另列说明。",
+  "next_step": "按交付清单逐条打开引用，核实原文和日期。",
+  "evidence_boundary": "教学演示。未核验真实用户需求、订单或回款。",
+  "source_review": "2026-12-29",
+  "action": "https://aipmandy.github.io/google-ai-income-handbook/?lang=zh&example=1#exercise",
+  "markdown": "https://aipmandy.github.io/google-ai-income-handbook/practice-example.md",
+  "sources": [
+    {
+      "title": "交付核查清单",
+      "title_en": "Delivery checklist",
+      "url": "https://aipmandy.github.io/google-ai-income-handbook/templates/DELIVERY-QA.md"
+    },
+    {
+      "title": "任务提示词",
+      "title_en": "Prompt library",
+      "url": "https://aipmandy.github.io/google-ai-income-handbook/chapters/PROMPTS.md"
+    },
+    {
+      "title": "NotebookLM 引用说明",
+      "title_en": "NotebookLM citations",
+      "url": "https://support.google.com/notebooklm/answer/16179559?hl=en"
+    }
+  ],
+  "en": {
+    "question": "How should a Google AI comparison handle a missing sample size?",
+    "answer": "Cite the report and page for each number. Leave an undisclosed sample size empty. Do not treat it as zero or compute a difference.",
+    "steps": "Choose Research. Fictional report A lists 120 respondents on page 3. Report B describes the audience on page 2 but gives no count.",
+    "result": "A has 120 respondents (p. 3). B is undisclosed (p. 2). The difference is unknown.",
+    "on_error": "Flag a citation you cannot verify. Record differences in time periods or populations separately.",
+    "next_step": "Use the delivery checklist to verify each citation and date.",
+    "evidence_boundary": "Teaching example. No verified customer demand, order or payment."
+  }
+}

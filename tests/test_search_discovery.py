@@ -10,14 +10,18 @@ class SiteDiscoveryTest(unittest.TestCase):
         ns = {"sm":"http://www.sitemaps.org/schemas/sitemap/0.9"}
         urls = [e.text for e in root.findall(".//sm:loc", ns)]
         self.assertEqual(len(urls), len(set(urls)))
-        self.assertEqual(len(urls), 3)
+        self.assertEqual(set(urls), {BASE,BASE+"pdf/google-ai-income-handbook.pdf"})
+        self.assertNotIn(BASE+"print.html", urls)
+        self.assertIn('content="noindex,follow"', (ROOT/'print.html').read_text())
+        self.assertIn('href="chapters/COMPLETE-GUIDE.md"', (ROOT/'print.html').read_text())
         self.assertIn(BASE, urls)
         for u in urls:
             self.assertTrue(u.startswith(BASE))
             rel=u.removeprefix(BASE).strip('/')
             if rel: self.assertTrue((ROOT/rel).is_file(), rel)
         for node in root.findall("sm:url", ns):
-            self.assertEqual(node.find("sm:lastmod", ns).text, "2026-11-23")
+            date = "2026-12-29" if node.find("sm:loc", ns).text == BASE else "2026-11-23"
+            self.assertEqual(node.find("sm:lastmod", ns).text, date)
     def test_authoritative_page_and_machine_navigation(self):
         html=(ROOT/'index.html').read_text(encoding='utf-8')
         self.assertIn('rel="canonical" href="'+BASE+'"',html)

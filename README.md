@@ -14,6 +14,14 @@
 
 **快速联系作者：** 点击 [个人官网 metaver.vip](https://metaver.vip/) 了解 Andy；微信搜索 `AIPMAndy`（备注「Google AI 赚钱」）。网站首页和正文提供「复制微信」按钮。教程、PDF、模板均可免费阅读，不要求先添加微信。
 
+## 一次可核对的练习
+
+**用 Google AI 对照两份报告，样本量缺了一项怎么办？** 给每个数字标明报告和页码。没有披露的样本量保留为空，不能填零，也不能据此计算差值。
+
+[按步骤核对](practice-example.md) · [读取输入和预期结果](practice-example.json) · [网页练习](https://aipmandy.github.io/google-ai-income-handbook/?lang=zh&example=1#exercise)
+
+教学演示。未核验真实用户需求、订单或回款。
+
 <!-- andy-geo:start -->
 ## 一句话简介
 
