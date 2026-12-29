@@ -2,7 +2,7 @@
 
 将花括号替换为你有权使用的信息；涉及真实客户数据前先取得授权。
 
-**作者：AI 酋长 Andy｜微信：AIPMAndy｜个人官网：https://metaver.vip/**
+**作者：AI酋长Andy｜微信：AIPMAndy｜个人官网：https://metaver.vip/**
 
 ## 01｜需求访谈 · 客户访谈问题
 

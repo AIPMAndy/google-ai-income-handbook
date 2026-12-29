@@ -2,7 +2,7 @@
 
 > 实验，不保证成交与收入。每天请保留可以复核的证据。
 
-**作者：AI 酋长 Andy｜微信：AIPMAndy｜个人官网：https://metaver.vip/**
+**作者：AI酋长Andy｜微信：AIPMAndy｜个人官网：https://metaver.vip/**
 
 - [ ] Day 01｜定位｜确定一个真实买家角色｜证据：买家与成果卡
 - [ ] Day 02｜定位｜列出 10 个可能的问题｜证据：买家与成果卡

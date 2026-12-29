@@ -1,6 +1,6 @@
 # Google AI 赚钱保姆级实战攻略
 
-> 2026-11-23 修订｜AI 酋长 Andy / 星觉科技｜微信 AIPMAndy｜教程免费｜非 Google 官方
+> 2026-11-23 修订｜AI酋长Andy / 星觉科技｜微信 AIPMAndy｜教程免费｜非 Google 官方
 
 个人官网：https://metaver.vip/ ｜ 服务与陪跑：https://metaver.vip/services ｜ 微信：AIPMAndy（复制后在微信搜索）
 

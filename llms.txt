@@ -1,5 +1,5 @@
 # Google AI 赚钱保姆级实战攻略（非 Google 官方）
-> 作者：AI 酋长 Andy / 星觉科技。内容核验基线：2026-11-23；功能、地区、价格和商业条款可能变化。
+> 作者：AI酋长Andy / 星觉科技。内容核验基线：2026-11-23；功能、地区、价格和商业条款可能变化。
 
 - [网页教程](https://aipmandy.github.io/google-ai-income-handbook/)：8 条交付路径、22 章、16 套 Prompt、30 天执行计划
 - [可打印全文](https://aipmandy.github.io/google-ai-income-handbook/print.html)
